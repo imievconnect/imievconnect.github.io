@@ -8,6 +8,14 @@
     "notes": "Battery screens tested in portrait and landscape with passive CAN fixtures. No live Bluetooth or vehicle data tested."
   },
   {
+    "device": "Android device (model unrecorded)",
+    "vehicle": "Mitsubishi i-MiEV",
+    "adapter": "Model unrecorded",
+    "version": "Community beta",
+    "status": "Observed in one field test",
+    "notes": "Live CAN and all 88 cell readings visible. Other device and adapter combinations remain unverified."
+  },
+  {
     "device": "ESSGOO UIS8581A / API 29",
     "vehicle": "Mitsubishi i-MiEV",
     "adapter": "Vgate iCar Pro (Classic SPP)",
