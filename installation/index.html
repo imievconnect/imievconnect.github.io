@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="../assets/app-icon.png"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="i-MiEV Connect Community dashboard, setup guide, compatibility results and releases."><title>Installation · i-MiEV Connect Community</title><link rel="stylesheet" href="../assets/site.css"></head>
+<body><a class="skip" href="#content">Skip to content</a><header><div class="shell top"><a class="wordmark" href="../">i-MiEV<span> Connect</span></a><nav aria-label="Main navigation"><a href="../">Home</a><a href="../installation/" aria-current="page">Installation</a><a href="../compatibility/">Compatibility</a><a href="../releases/">Releases</a></nav></div></header>
+<main id="content" class="shell">
+<section class="reading"><p class="eyebrow">SETUP GUIDE</p><h1>Connect to your i-MiEV</h1>
+<p class="intro">Download the signed Community APK from the <a href="../releases/">release page</a>. Start with the vehicle parked.</p>
+<ol class="steps"><li><h2>Check your Android device</h2><p>The app requires Android 10 (API 29) or later and Bluetooth Classic. The <a href="../compatibility/">compatibility list</a> tracks hardware test results. Open the downloaded APK to install it. If Android asks, allow installs from that download source, then turn the permission off after installation.</p></li>
+<li><h2>Pair the OBD adapter</h2><p>Plug it into the vehicle’s OBD port and use Android’s Bluetooth settings or the app’s Adapter page to pair it. Use the PIN supplied by your adapter manufacturer if Android asks for it. Android 10 may request location permission to discover nearby devices.</p></li>
+<li><h2>Select the adapter</h2><p>In the app, open Adapter, select the paired device and tap Connect. Enable automatic connection if you want the app to reconnect when opened.</p></li>
+<li><h2>Check for live data</h2><p>Open Dashboard or Battery. A dash means no recent reading is available. If there are no live values, close other OBD apps, check that the car is awake and retry from the Adapter page.</p></li></ol>
+<h2>Battery configuration</h2>
+<p>Open Settings → Battery configuration. Choose Original 16 kWh (default), Original 14.5 kWh or Custom / upgraded. For a custom pack, enter its nominal capacity in kWh. Cell count is set separately. Automatic detection confirms 88 fresh cells. Select 80 for a known 80-cell pack using the supported cell layout. Restore defaults here if needed. These settings are saved on this device.</p>
+<h2>Individual cell voltages</h2>
+<p>Open Battery to see numbered cells with three decimal places. Tap a cell to show its reading. Red marks the lowest reading, blue marks the highest and green marks the other valid readings. A dash indicates missing or expired data. The valid count and status indicate whether the sample is complete.</p>
+<p>The cell voltage delta is maximum minus minimum, expressed in millivolts. The app shows it only when every expected cell has a fresh, valid reading. The lowest, highest and average voltages can also describe an incomplete sample.</p>
+<figure><img src="../assets/battery-landscape.png" width="1024" height="720" alt="Battery page showing the pack statistics and numbered cell graph during a test"><figcaption>Simulated Android 10 with test-fixture data.</figcaption></figure>
+<h2>Capacity, SOH and energy</h2>
+<p>Nominal capacity is the installed capacity you selected in kWh. The BMU-reported value is shown separately in Ah when received. Beta 2 does not receive a verified BMU SOH percentage. On original packs the energy estimates remain unavailable without it.</p>
+<p>For a custom pack, manual SOH scales nominal capacity by the entered percentage. No SOH correction uses nominal capacity directly. Estimated remaining energy then multiplies the estimated capacity by the live SOC percentage. Estimates may differ from usable energy, and entered values never change the vehicle or its reported SOC.</p>
+<figure><img class="portrait" src="../assets/battery-configuration.png" width="412" height="850" alt="Battery configuration with a custom pack, manual SOH and an 80-cell setting"><figcaption>Battery configuration on simulated Android 10.</figcaption></figure></section>
+</main>
+<footer><div class="shell foot"><span>i-MiEV Connect Community</span><a href="https://github.com/imievconnect/imievconnect.github.io">Website repository</a></div></footer></body></html>

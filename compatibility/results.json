@@ -1,0 +1,18 @@
+[
+  {
+    "device": "Android 10 / API 29 (simulated)",
+    "vehicle": "None",
+    "adapter": "None",
+    "version": "0.1.0-beta.2",
+    "status": "UI tested",
+    "notes": "Battery screens tested in portrait and landscape with passive CAN fixtures. No live Bluetooth or vehicle data tested."
+  },
+  {
+    "device": "ESSGOO UIS8581A / API 29",
+    "vehicle": "Mitsubishi i-MiEV",
+    "adapter": "Vgate iCar Pro (Classic SPP)",
+    "version": "0.1.0-beta.2",
+    "status": "Pending",
+    "notes": "Community Edition hardware test pending."
+  }
+]
